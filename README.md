@@ -18,6 +18,7 @@ This repository contains my personal solutions to various programming exercises 
 | **JavaScript** | 1 | [`./solutions/javascript`](./solutions/javascript) |
 | **Kotlin** | 1 | [`./solutions/kotlin`](./solutions/kotlin) |
 | **Python** | 3 | [`./solutions/python`](./solutions/python) |
+| **Rust** | 2 | [`./solutions/rust`](./solutions/rust) |
 
 <!-- Supported Tracks table End -->
 
